@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elly Semo Akwimbi | Digital Creative & AI Specialist</title>
+<meta name="description" content="Elly Semo Akwimbi — Kenyan Digital Creative, Graphics Designer, Digital Marketer and AI Specialist.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--ink:#07110d;--paper:#f4f0e7;--lime:#d9ff52;--green:#123b2a;--muted:#66716b;--white:#fff;--line:#d9ddd6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}.wrap{width:min(1180px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:50;background:rgba(244,240,231,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-family:"Space Grotesk";font-weight:700;font-size:21px;letter-spacing:-.04em}.logo b{color:#3e8f5e}
+.links{display:flex;gap:28px;font-size:14px;font-weight:600}.links a:hover{color:#3e8f5e}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:100px;background:var(--ink);color:var(--white);font-weight:700;border:1px solid var(--ink);transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn.lime{background:var(--lime);color:var(--ink);border-color:var(--lime)}.btn.ghost{background:transparent;color:var(--ink)}
+.hero{padding:72px 0 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;min-height:720px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800;color:#3e8f5e;margin-bottom:17px}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif}
+h1{font-size:clamp(48px,6.7vw,86px);line-height:.94;letter-spacing:-.065em;max-width:750px}
+h1 span{color:#3e8f5e}.lead{font-size:19px;line-height:1.7;color:#5c6861;max-width:650px;margin:26px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.photo-wrap{position:relative;max-width:470px;margin-left:auto}
+.photo-wrap:before{content:"";position:absolute;inset:28px -24px -25px 25px;border-radius:35px;background:var(--green);transform:rotate(4deg)}
+.photo{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:35px;filter:saturate(.94);box-shadow:0 30px 70px rgba(7,17,13,.18)}
+.badge{position:absolute;z-index:3;left:-35px;bottom:35px;background:var(--lime);padding:17px 20px;border-radius:18px;font-weight:800;max-width:180px;box-shadow:0 15px 35px rgba(7,17,13,.16)}
+.badge small{display:block;font-weight:600;margin-top:3px}
+.marquee{background:var(--ink);color:var(--lime);padding:14px 0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.marquee div{display:flex;justify-content:center;gap:35px}
+section{padding:95px 0;border-bottom:1px solid var(--line)}
+.section-top{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:42px}
+h2{font-size:clamp(38px,5vw,60px);line-height:1;letter-spacing:-.05em}
+.section-top p{max-width:520px;color:var(--muted);line-height:1.7}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:25px;padding:30px;min-height:250px;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 45px rgba(7,17,13,.08)}
+.number{font-family:"Space Grotesk";font-size:13px;color:#3e8f5e;font-weight:700;margin-bottom:35px}
+.card h3{font-size:24px;margin-bottom:10px}.card p{color:var(--muted);line-height:1.65}
+.portfolio{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.project{min-height:330px;border-radius:28px;padding:31px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;position:relative;overflow:hidden;background:linear-gradient(145deg,#194c35,#08140e)}
+.project:nth-child(2){background:linear-gradient(145deg,#8a5b2a,#22170d)}
+.project:nth-child(3){background:linear-gradient(145deg,#20546c,#0b1920)}
+.project:nth-child(4){background:linear-gradient(145deg,#69344f,#180e15)}
+.project:after{content:"↗";position:absolute;right:28px;top:25px;font-size:30px;color:var(--lime)}
+.project .type{color:var(--lime);font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+.project h3{font-size:34px;margin:8px 0}.project p{max-width:520px;color:#dce4de}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px}.about-copy p{color:var(--muted);font-size:18px;line-height:1.8;margin-bottom:18px}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.skill{padding:10px 13px;background:#e9eee7;border-radius:10px;font-size:13px;font-weight:700}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border-top:2px solid var(--ink);padding-top:20px}.step b{color:#3e8f5e}.step h3{margin:10px 0 7px}.step p{font-size:14px;color:var(--muted)}
+.testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.quote{background:var(--green);color:#fff;border-radius:25px;padding:32px}.quote p{font-family:"Space Grotesk";font-size:22px;line-height:1.35}.quote small{display:block;margin-top:22px;color:#b8c9bf}
+.cta{background:var(--lime);border-radius:35px;padding:55px;display:flex;align-items:end;justify-content:space-between;gap:40px}.cta h2{max-width:700px}.cta p{margin-top:13px;max-width:600px;color:#394329}
+footer{padding:35px 0;display:flex;justify-content:space-between;gap:20px;color:#68736d;font-size:13px}
+@media(max-width:850px){.links{display:none}.hero,.about{grid-template-columns:1fr}.hero{padding-top:55px;min-height:auto}.photo-wrap{margin:25px auto 0;max-width:420px}.services,.process{grid-template-columns:1fr 1fr}.portfolio,.testimonials{grid-template-columns:1fr}.cta{display:block}.cta .btn{margin-top:25px}}
+@media(max-width:520px){.services,.process{grid-template-columns:1fr}.hero h1{font-size:49px}.badge{left:10px}.section-top{display:block}.section-top p{margin-top:18px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a class="logo" href="#">ELLY<b>.</b> / DIGITAL</a>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a></div>
+<a class="btn lime" href="#contact">Hire Me</a>
+</div></nav>
+
+<header class="wrap hero">
+<div>
+<div class="eyebrow">Kenya • Digital Creative • AI Specialist</div>
+<h1>I make brands <span>look better</span> and work smarter.</h1>
+<p class="lead">I'm Elly Semo Akwimbi — a graphics designer, digital marketer, content creator and AI specialist helping businesses and creators turn ideas into professional digital experiences.</p>
+<div class="actions"><a class="btn" href="#work">See My Work</a><a class="btn ghost" href="#contact">Start a Project →</a></div>
+</div>
+<div class="photo-wrap">
+<img class="photo" src="elly-profile.jpg" alt="Elly Semo Akwimbi — Digital Creative">
+<div class="badge">CREATIVE + AI<small>Design • Content • Growth</small></div>
+</div>
+</header>
+
+<div class="marquee"><div>GRAPHICS DESIGN ✦ SOCIAL MEDIA ✦ DIGITAL MARKETING ✦ AI SOLUTIONS ✦ CONTENT CREATION ✦ AI TRAINING ✦</div></div>
+
+<section id="services"><div class="wrap">
+<div class="section-top"><h2>Services built<br>to get noticed.</h2><p>Whether you need a stronger visual identity, consistent social content or practical AI support, I combine creativity with tools that make the work faster and smarter.</p></div>
+<div class="services">
+<div class="card"><div class="number">01 / DESIGN</div><h3>Graphics Design</h3><p>Posters, flyers, social media graphics, logos, business cards, promotional creatives and branded visuals.</p></div>
+<div class="card"><div class="number">02 / SOCIAL</div><h3>Social Media</h3><p>Page positioning, content planning, captions, campaign creatives and visual systems that keep your brand active.</p></div>
+<div class="card"><div class="number">03 / AI</div><h3>AI Solutions</h3><p>Prompt creation, AI content, workflow support, AI-powered concepts and practical productivity solutions.</p></div>
+<div class="card"><div class="number">04 / MARKETING</div><h3>Digital Marketing</h3><p>Competitor research, digital positioning, campaign thinking and content designed around business goals.</p></div>
+<div class="card"><div class="number">05 / CONTENT</div><h3>Writing & Ebooks</h3><p>Ebooks, scripts, social copy, educational content and digital products built for online audiences.</p></div>
+<div class="card"><div class="number">06 / TRAINING</div><h3>AI Training</h3><p>Beginner-friendly AI training covering tools, prompting and practical ways to turn AI skills into opportunities.</p></div>
+</div></div></section>
+
+<section id="work"><div class="wrap">
+<div class="section-top"><h2>Selected<br>work.</h2><p>Projects and digital products that show how I blend design, communication, marketing and AI.</p></div>
+<div class="portfolio">
+<div class="project"><div class="type">Branding & Packaging</div><h3>Magaxy Enterprises</h3><p>Branding and promotional direction for Kenyan consumer products including soaps, petroleum jelly and shampoo.</p></div>
+<div class="project"><div class="type">AI Education</div><h3>AI VORA SOLUTIONS</h3><p>A two-week beginner AI programme with lessons, training materials, assessments, prompt resources and marketing assets.</p></div>
+<div class="project"><div class="type">Digital Content</div><h3>Kanairo Conversations</h3><p>Content concepts around society, entrepreneurship, relationships, finance, Gen Z and digital opportunities.</p></div>
+<div class="project"><div class="type">Digital Products</div><h3>Ebooks & Guides</h3><p>Practical digital products covering freelancing, relationships, financial intimacy, mental toughness and digital wellbeing.</p></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">About Elly</div><h2>Creative thinking with a business mindset.</h2></div>
+<div class="about-copy">
+<p>I bring together graphics design, communication, digital marketing, content creation and AI tools to help ideas become useful, professional digital experiences.</p>
+<p>My philosophy is simple: understand the goal, create something people want to look at, communicate clearly, then use technology where it gives the client a real advantage.</p>
+<div class="skills"><span class="skill">Canva</span><span class="skill">Graphics Design</span><span class="skill">AI Tools</span><span class="skill">Digital Marketing</span><span class="skill">Social Media</span><span class="skill">Prompt Engineering</span><span class="skill">Content Creation</span><span class="skill">Ebook Creation</span></div>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<div class="section-top"><h2>How I work.</h2><p>A simple process that keeps projects focused, professional and easy to move forward.</p></div>
+<div class="process">
+<div class="step"><b>01</b><h3>Discover</h3><p>We clarify your brand, audience, goal and what needs to improve.</p></div>
+<div class="step"><b>02</b><h3>Plan</h3><p>I define the visual direction, content approach and deliverables.</p></div>
+<div class="step"><b>03</b><h3>Create</h3><p>I design, write and use AI tools where they improve speed or quality.</p></div>
+<div class="step"><b>04</b><h3>Deliver</h3><p>You receive polished, usable assets ready for your digital platforms.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="section-top"><h2>Why work with me?</h2><p>You don't just get a designer. You get someone who understands the connection between visual communication, content, marketing and emerging AI tools.</p></div>
+<div class="testimonials">
+<div class="quote"><p>“Design should not only look good. It should communicate, position and sell.”</p><small>— Elly Semo Akwimbi / Creative Philosophy</small></div>
+<div class="quote"><p>“The goal is to turn your idea into something people can understand, remember and act on.”</p><small>— Client-first approach</small></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="cta"><div><div class="eyebrow" style="color:#15200f">Let's build something</div><h2>Your next brand upgrade starts with one conversation.</h2><p>Need a poster, social media package, brand design, AI solution, content or a complete digital presence? Let's discuss the project.</p></div>
+<div><a class="btn" href="mailto:ellysemodesigns@gmail.com">Email Me →</a></div></div>
+</div></section>
+
+<footer class="wrap"><span>© 2026 Elly Semo Akwimbi</span><span>Digital Creative • AI Specialist • Marketer</span></footer>
+</body>
+</html>
